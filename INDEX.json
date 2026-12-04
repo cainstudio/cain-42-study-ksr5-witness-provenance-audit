@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr5-witness-provenance-audit-2026-12-01",
+  "seal": "OMEGA-000001584",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T18:52:14Z",
+  "sealed_merkle_root": "d31c40a4501de18ad9d3ef364c4c8276a5ed070acfb92a034b9518ea9a573274",
+  "root_matches": true,
+  "study_verdict": "WITNESS_CHANNEL_IS_FAMILY_KEYED"
+ }
+]

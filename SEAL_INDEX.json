@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr5-witness-provenance-audit-2026-12-01": {
+   "seal_label": "OMEGA-000001584",
+   "seal_number": 1584,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "d31c40a4501de18ad9d3ef364c4c8276a5ed070acfb92a034b9518ea9a573274",
+   "verifier": "verify_ksr5_offline.py: exit 0 \u00b7 16/16 checks passed",
+   "ip_flagged": 0,
+   "decision_id": "fd_8f63c48a98c74f0c976e0676",
+   "sealed_at": "2026-12-01T18:52:14Z",
+   "bundle": "https://clawx.click/evidence/ksr5-witness-provenance-audit-2026-12-01/"
+  }
+ }
+}
